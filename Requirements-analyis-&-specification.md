@@ -1,4 +1,4 @@
-# Definiranje strukture specifikacije zahtjeva 
+# Software requirement specification for SCVZ
 
 # 1. INTRODUCTION
 ## 1.1.Purpose 
@@ -221,3 +221,13 @@ NFR-10 – The system will enable reviews to be anonymous.
 There are no additional requirements.
 
 # 5. WIREFRAMES
+## 5.1. Student login
+![image](https://github.com/foivz/pi2024-zadace-rbistrici22/assets/162188829/b94d23b7-db9f-4838-bffd-766724a724c7)
+## 5.2 Review after meal
+![image](https://github.com/foivz/pi2024-zadace-rbistrici22/assets/162188829/d9fad6f5-3fa9-4c65-b77f-92cba4e2950f)
+## 5.3 Catalogue creation
+![image](https://github.com/foivz/pi2024-zadace-rbistrici22/assets/162188829/9262bc5d-e6b2-4381-beaf-9b25ff350941)
+## 5.4 Popular dishes
+![image](https://github.com/foivz/pi2024-zadace-rbistrici22/assets/162188829/71304d09-60c6-4a84-adbd-8e9625a61044)
+
+
