@@ -35,6 +35,7 @@ SCVZ student restaurant staff - employees working at the student restaurant. The
 ISSR - Information System of Student Rights, platform that manages and tracks the entitlements and privileges that students have access to. This can include information on scholarships, financial aid, housing benefits, meal subsidies, or other student welfare services.
 
 
+
 ## 1.4. References
 1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 ## 1.5. Document structure
@@ -161,6 +162,7 @@ Source | SCVZ
 ## 3.1. Apportioning of requirements / Dynamics of request realization
 In the initial version of the software, requierments with the highest priority will be implemented.
 This includes:
+
 FR-1 - The system will provide a performance analytics module for menu items, highlighting sales and feedback scores in a user-friendly dashboard.
 
 FR-2 - The system will enable students to login.
